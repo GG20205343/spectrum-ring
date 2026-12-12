@@ -1,0 +1,107 @@
+# Spectrum Ring · 默认设置（v17）
+# 这份就是「订阅者装上后第一次看到的样子」。改哪行都行，右边注释说明了范围。
+
+# ================= 壁纸属性（WE 右侧面板，共 28 项） =================
+scheme            = 0             # 配色方案｜冷蓝｜可选 0=冷蓝 / 1=品红 / 2=琥珀 / 3=翡翠 / 4=紫罗兰 / 5=珊瑚 / 6=极光 / 7=墨白 / 8=自定义（用下面三个颜色）
+colorlow          = 0.118 0.275 1 # 低音色（配色选「自定义」才生效）｜R G B（0–1）
+colormid          = 0.184 0.816 1 # 中音色｜R G B（0–1）
+colorhigh         = 0.525 0.949 1 # 高音色｜R G B（0–1）
+intensity         = 1             # 频谱强度｜0.4–2.2，步进 0.1
+framerate         = 60            # 帧率上限（30–300）｜30–300，步进 5
+camerazoom        = 7.55          # 镜头距离｜4.6–12.0，步进 0.05
+fov               = 45            # 广角视野｜28–56，步进 1
+bloom             = true          # 泛光特效｜true / false
+effects           = true          # 高潮特效｜true / false
+fxrate            = 0             # 高潮间隔预设｜适中（约 22 秒一次）｜可选 0=稀疏（约 35 秒一次） / 1=适中（约 22 秒一次） / 2=密集（约 14 秒一次）
+layers            = true          # 乐器分层｜true / false
+waterfall         = true          # 环形瀑布｜true / false
+mousedrag         = true         # 拖动旋转视角｜true / false
+mousefollow       = true          # 鼠标视差跟随｜true / false
+choreo            = true          # 镜头编舞｜true / false
+showclock         = true          # 显示时钟｜true / false
+clockstyle        = 0             # 时间样式｜大字（时间 + 日期）｜可选 0=大字（时间 + 日期） / 1=横排（一行） / 2=双行（日期在上） / 3=极简（只有时间）
+shownowplaying    = true          # 显示曲名｜true / false
+hideui            = false         # 隐藏所有界面元素｜true / false
+lang              = 0             # 界面语言 / Language｜简体中文｜可选 0=简体中文 / 1=English / 2=日本語 / 3=한국어 / 4=Русский
+clickaction       = 2             # 鼠标单击（点桌面时做什么）｜放一次高潮｜可选 0=无动作 / 1=放一次高潮 / 2=翻转归正 / 3=下一套配色
+showsettings      = true          # 显示设置按钮（鼠标移到左下角浮出的齿轮）｜true / false
+colorswitch       = 1             # 下一套配色：渐变还是秒切｜渐变（用渐变时长）｜可选 0=渐变（用渐变时长） / 1=秒切
+musicmode         = 0             # 壁纸音乐（默认自动播放，可以关）｜自动播放：系统有声音时让位｜可选 0=自动播放：系统有声音时让位 / 1=一直播放（不与系统声音让位） / 2=关闭
+musictrack        = 3             # 试听曲目｜Pulse · 128bpm 四踩｜可选 0=Half Time · 84bpm 慢拍 / 1=Downtempo · 96bpm / 2=Ambient · 70bpm 大间隔 / 3=Pulse · 128bpm 四踩
+musicvolume       = 70            # 试听曲音量｜0–100，步进 5
+musicfile         =               # 自定义歌曲（选一个本地音频文件，优先于内置曲）｜留空 = 用内置曲；填文件路径 = 用那首歌（一般不手填，在 WE 属性里选）
+
+# ---------------- 面板设置（打开齿轮看到的那些） ----------------
+# 值都写在这里，改完发我，我按这个改代码里的默认值。
+
+[画面]
+intensity         = 1             # 频谱强度 0.4–2.2
+targetFps         = 60            # 画面帧率 30–300
+bloom             = true          # 泛光
+quality           = high          # 画质 high / mid / low
+choreo            = true          # 镜头编舞
+layers            = true          # 乐器分层
+waterfall         = true          # 瀑布残影
+autoRotate        = true          # 自动运镜
+followSens        = 1             # 鼠标跟随灵敏度 0–4
+mouseFollow       = true          # 鼠标视差
+mouseDrag         = false         # 拖动旋转（壁纸里默认关）
+cameraZoom        = 7.55          # 镜头距离 4.6–12
+cameraFov         = 45           # 广角视野 28–56
+
+[配色]
+themeKey          = arctic        # 预设配色：arctic 冷蓝 / magenta 品红 / amber 琥珀 / emerald 翡翠 / violet 紫罗兰 / coral 珊瑚 / aurora 极光 / mono 墨白
+autoColor         = false         # 自动变色
+autoPeriod        = 10           # 变色周期（秒）5–120
+colorFade         = 8           # 渐变时长（秒）0–10，0 = 秒切
+colorSwitch       = instant          # 下一套配色：fade 渐变 / instant 秒切
+colorDetail       = false         # 精细调色（五色标）
+customLow         = #1e46ff        # 自定义低音色
+customMid         = #2fd0ff        # 自定义中音色
+customHigh        = #86f2ff        # 自定义高音色
+
+[高潮]
+effects           = true          # 高潮特效总开关
+dropCool          = 10            # 高潮间隔（秒）6–45
+halo              = true         # 中心光晕
+corePulse         = true          # 球体跟低频缩放
+jet               = true         # 喷流光柱
+jetDir            = mix             # 喷流方向 h 横 / v 竖 / mix 随机
+recolorOnRight    = true        # 归正瞬间换色
+
+[节拍]
+beatOn            = false         # 节拍触发总开关
+beatMode          = color         # 动作：color 变色 / climax 高潮 / both 高潮+变色
+beatAlgo          = flux          # 判定：flux 通量 / energy 能量
+beatSens          = 1             # 灵敏度 0 低 / 1 中 / 2 高
+beatGap           = 0           # 最小间隔（秒）0–8
+beatFade          = 0           # 节拍变色渐变（秒）0–6
+
+[音乐]
+musicMode         = auto          # auto 自动 / demo 只用内置 / off 关闭
+musicTrack        = 3             # 0 Half Time / 1 Downtempo / 2 Ambient / 3 Pulse（默认 pulse）
+musicVolume       = 70            # 0–100
+
+[录制]
+recordSeconds     = 10            # 5–120
+recordFps         = 60            # 30–300
+recordHD          = true          # 2 倍超采样
+recordAudio       = true          # 录声音（壁纸里无效）
+
+[显示]
+clockStyle        = 0             # 0 大字 / 1 横排 / 2 双行 / 3 极简
+showClock         = true          # 显示时钟
+showNowPlaying    = true          # 显示曲名
+uiScale           = 1.5           # 界面大小 0.8–2.2
+clickAction       = flip          # 单击：off / drop 高潮 / flip 归正 / palette 换色
+keysOn            = true          # 按键触发
+showSettings      = true          # 显示左下角齿轮
+wpToolsCollapsed  = false         # 右上角快捷条默认收起吗
+volume            = 100           # 自己的音频音量
+
+# ---------------- 说明 ----------------
+# 1. 「壁纸属性」那段是 WE 右侧属性面板的默认值（project.json），
+#    订阅者第一次装就是这个值；「面板设置」是代码里的默认值。
+# 2. 面板设置会存到用户本机，改默认只影响新订阅和点过「恢复默认设置」的人。
+# 3. 只改等号右边的值；不确定的行原样留着就行，别删。
+# 4. 改完把这个 txt 发我，我直接按它出新版。

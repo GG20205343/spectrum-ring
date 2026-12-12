@@ -1,0 +1,359 @@
+{
+  "file" : "index.html",
+  "preview" : "preview.png",
+  "type" : "web",
+  "title" : "Spectrum Ring",
+  "general" : {
+    "supportsaudioprocessing" : true,
+    "properties" : {
+      "scheme" : {
+        "order" : 1,
+        "text" : "配色方案",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "冷蓝",
+            "value" : "0"
+          },
+          {
+            "label" : "品红",
+            "value" : "1"
+          },
+          {
+            "label" : "琥珀",
+            "value" : "2"
+          },
+          {
+            "label" : "翡翠",
+            "value" : "3"
+          },
+          {
+            "label" : "紫罗兰",
+            "value" : "4"
+          },
+          {
+            "label" : "珊瑚",
+            "value" : "5"
+          },
+          {
+            "label" : "极光",
+            "value" : "6"
+          },
+          {
+            "label" : "墨白",
+            "value" : "7"
+          },
+          {
+            "label" : "自定义（用下面三个颜色）",
+            "value" : "8"
+          }
+        ]
+      },
+      "colorlow" : {
+        "order" : 2,
+        "text" : "　低音色（配色选「自定义」才生效）",
+        "type" : "color",
+        "value" : "0.118 0.275 1"
+      },
+      "colormid" : {
+        "order" : 3,
+        "text" : "　中音色",
+        "type" : "color",
+        "value" : "0.184 0.816 1"
+      },
+      "colorhigh" : {
+        "order" : 4,
+        "text" : "　高音色",
+        "type" : "color",
+        "value" : "0.525 0.949 1"
+      },
+      "intensity" : {
+        "order" : 5,
+        "text" : "频谱强度",
+        "type" : "slider",
+        "value" : 1,
+        "min" : 0.4,
+        "max" : 2.2,
+        "step" : 0.1
+      },
+      "framerate" : {
+        "order" : 6,
+        "text" : "帧率上限（30–300）",
+        "type" : "slider",
+        "value" : 60,
+        "min" : 30,
+        "max" : 300,
+        "step" : 5
+      },
+      "camerazoom" : {
+        "order" : 7,
+        "text" : "镜头距离",
+        "type" : "slider",
+        "value" : 7.55,
+        "min" : 4.6,
+        "max" : 12.0,
+        "step" : 0.05
+      },
+      "fov" : {
+        "order" : 8,
+        "text" : "广角视野",
+        "type" : "slider",
+        "value" : 40,
+        "min" : 28,
+        "max" : 56,
+        "step" : 1
+      },
+      "bloom" : {
+        "order" : 9,
+        "text" : "泛光特效",
+        "type" : "bool",
+        "value" : true
+      },
+      "effects" : {
+        "order" : 10,
+        "text" : "高潮特效",
+        "type" : "bool",
+        "value" : true
+      },
+      "fxrate" : {
+        "order" : 11,
+        "text" : "高潮间隔预设",
+        "type" : "combo",
+        "value" : "1",
+        "options" : [
+          {
+            "label" : "稀疏（约 35 秒一次）",
+            "value" : "0"
+          },
+          {
+            "label" : "适中（约 22 秒一次）",
+            "value" : "1"
+          },
+          {
+            "label" : "密集（约 14 秒一次）",
+            "value" : "2"
+          }
+        ]
+      },
+      "layers" : {
+        "order" : 12,
+        "text" : "乐器分层",
+        "type" : "bool",
+        "value" : true
+      },
+      "waterfall" : {
+        "order" : 13,
+        "text" : "环形瀑布",
+        "type" : "bool",
+        "value" : true
+      },
+      "mousedrag" : {
+        "order" : 14,
+        "text" : "拖动旋转视角",
+        "type" : "bool",
+        "value" : false
+      },
+      "mousefollow" : {
+        "order" : 15,
+        "text" : "鼠标视差跟随",
+        "type" : "bool",
+        "value" : true
+      },
+      "choreo" : {
+        "order" : 16,
+        "text" : "镜头编舞",
+        "type" : "bool",
+        "value" : true
+      },
+      "showclock" : {
+        "order" : 17,
+        "text" : "显示时钟",
+        "type" : "bool",
+        "value" : true
+      },
+      "clockstyle" : {
+        "order" : 18,
+        "text" : "时间样式",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "大字（时间 + 日期）",
+            "value" : "0"
+          },
+          {
+            "label" : "横排（一行）",
+            "value" : "1"
+          },
+          {
+            "label" : "双行（日期在上）",
+            "value" : "2"
+          },
+          {
+            "label" : "极简（只有时间）",
+            "value" : "3"
+          }
+        ]
+      },
+      "shownowplaying" : {
+        "order" : 19,
+        "text" : "显示曲名",
+        "type" : "bool",
+        "value" : true
+      },
+      "hideui" : {
+        "order" : 20,
+        "text" : "隐藏所有界面元素",
+        "type" : "bool",
+        "value" : false
+      },
+      "lang" : {
+        "order" : 21,
+        "text" : "界面语言 / Language",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "简体中文",
+            "value" : "0"
+          },
+          {
+            "label" : "English",
+            "value" : "1"
+          },
+          {
+            "label" : "日本語",
+            "value" : "2"
+          },
+          {
+            "label" : "한국어",
+            "value" : "3"
+          },
+          {
+            "label" : "Русский",
+            "value" : "4"
+          }
+        ]
+      },
+      "clickaction" : {
+        "order" : 22,
+        "text" : "鼠标单击（点桌面时做什么）",
+        "type" : "combo",
+        "value" : "1",
+        "options" : [
+          {
+            "label" : "无动作",
+            "value" : "0"
+          },
+          {
+            "label" : "放一次高潮",
+            "value" : "1"
+          },
+          {
+            "label" : "翻转归正",
+            "value" : "2"
+          },
+          {
+            "label" : "下一套配色",
+            "value" : "3"
+          }
+        ]
+      },
+      "showsettings" : {
+        "order" : 23,
+        "text" : "显示设置按钮（鼠标移到左下角浮出的齿轮）",
+        "type" : "bool",
+        "value" : true
+      },
+      "colorswitch" : {
+        "order" : 24,
+        "text" : "下一套配色：渐变还是秒切",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "渐变（用渐变时长）",
+            "value" : "0"
+          },
+          {
+            "label" : "秒切",
+            "value" : "1"
+          }
+        ]
+      },
+      "musicmode" : {
+        "order" : 25,
+        "text" : "壁纸音乐（默认自动播放，可以关）",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "自动播放：系统有声音时让位",
+            "value" : "0"
+          },
+          {
+            "label" : "一直播放（不与系统声音让位）",
+            "value" : "1"
+          },
+          {
+            "label" : "关闭",
+            "value" : "2"
+          }
+        ]
+      },
+      "musictrack" : {
+        "order" : 26,
+        "text" : "试听曲目",
+        "type" : "combo",
+        "value" : "0",
+        "options" : [
+          {
+            "label" : "Pulse · 128bpm 四踩",
+            "value" : "0"
+          },
+          {
+            "label" : "Drive · 132bpm 推进",
+            "value" : "1"
+          },
+          {
+            "label" : "Neon · 126bpm 亮",
+            "value" : "2"
+          },
+          {
+            "label" : "Surge · 140bpm 凶",
+            "value" : "3"
+          },
+          {
+            "label" : "Half Time · 84bpm 慢拍",
+            "value" : "4"
+          },
+          {
+            "label" : "Downtempo · 96bpm",
+            "value" : "5"
+          },
+          {
+            "label" : "Ambient · 70bpm 大间隔",
+            "value" : "6"
+          }
+        ]
+      },
+      "musicvolume" : {
+        "order" : 27,
+        "text" : "试听曲音量",
+        "type" : "slider",
+        "value" : 70,
+        "min" : 0,
+        "max" : 100,
+        "step" : 5
+      },
+      "musicfile" : {
+        "order" : 28,
+        "text" : "自定义歌曲（选一个本地音频文件，优先于内置曲）",
+        "type" : "file",
+        "value" : ""
+      }
+    }
+  },
+  "version" : 1
+}

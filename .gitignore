@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+dist/
+
+# 发布产物（发 GitHub Releases，不进仓库）
+*.zip
+
+# 音频母带与临时文件
+*.wav
+demo-audio/
+
+# 调试脚本与截图
+tmp-*.mjs
+shot-*.png
+single-guide.png
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,9 @@
+[
+  { "file": "audio/pulse-128.ogg", "name": "Pulse", "bpm": 128 },
+  { "file": "audio/drive-132.ogg", "name": "Drive", "bpm": 132 },
+  { "file": "audio/neon-126.ogg", "name": "Neon", "bpm": 126 },
+  { "file": "audio/surge-140.ogg", "name": "Surge", "bpm": 140 },
+  { "file": "audio/halftime-84.ogg", "name": "Half Time", "bpm": 84 },
+  { "file": "audio/downtempo-96.ogg", "name": "Downtempo", "bpm": 96 },
+  { "file": "audio/ambient-70.ogg", "name": "Ambient", "bpm": 70 }
+]
